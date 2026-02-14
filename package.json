@@ -1,0 +1,19 @@
+{
+  "name": "task-manager",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/vnazyomkin/task-manager.git"
+  },
+  "author": "vnazyomkin",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vnazyomkin/task-manager/issues"
+  },
+  "homepage": "https://github.com/vnazyomkin/task-manager#readme"
+}
